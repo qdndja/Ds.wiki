@@ -1,0 +1,1 @@
+oi amigo! venha jogar Truco comigo, por favor receba as fichas 12R $ o mais rápido possível; espero vocês jogarem juntos no jogo! Link:https://luarmoon.go.link/?adj_t=hzab25p&adj_label=15103913
